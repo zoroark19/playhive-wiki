@@ -1,30 +1,30 @@
 {
   "source": "https://updates.playhive.com/api/v1/changelog/feed.rss",
-  "fetchedAt": "2026-11-30T07:49:05.321Z",
+  "fetchedAt": "2026-12-01T15:43:42.903Z",
   "items": [
+    {
+      "title": "Happy Winterfest! ⛄",
+      "link": "https://updates.playhive.com/changelog/happy-winterfest-snowman",
+      "pubDate": "2026-12-01T00:16:55.000Z",
+      "excerpt": "The presents are wrapped, and the tree is aglow… Winterfest is back, and Mailbot needs your help! ### Return To Sender 🎈 Grumpus has been up to his old tricks…"
+    },
+    {
+      "title": "December Daily 🎁",
+      "link": "https://updates.playhive.com/changelog/december-daily-gift",
+      "pubDate": "2026-12-01T00:09:10.000Z",
+      "excerpt": "'Tis the season for free cosmetics! December Daily is back and better than ever! From December 1st, a FREE present is waiting for you every other day until…"
+    },
+    {
+      "title": "December Quest Costume",
+      "link": "https://updates.playhive.com/changelog/december-quest-costume",
+      "pubDate": "2026-12-01T00:00:00.000Z",
+      "excerpt": "Watch your step, this one hurts to stand on... The Brick Head costume can now be purchased from the Quest Store!…"
+    },
     {
       "title": "Block Friday 2026 - WISH GRANTED!",
       "link": "https://updates.playhive.com/changelog/block-friday-2026-wish-granted",
       "pubDate": "2026-11-26T17:04:00.000Z",
       "excerpt": "Wishlist Hive items during Block Friday 2026 for a chance to get your wished-for items for FREE! On December 1st, we will randomly draw 100 players and grant…"
-    },
-    {
-      "title": "Block Friday 2026 Bundle",
-      "link": "https://updates.playhive.com/changelog/block-friday-2026-bundle",
-      "pubDate": "2026-11-25T12:39:53.000Z",
-      "excerpt": "Block Friday is here! Our biggest bundle of the year has returned, and it won’t be sticking around for long! Grab it now for only 990 Minecoins and unlock all…"
-    },
-    {
-      "title": "Block Friday Rank Sale",
-      "link": "https://updates.playhive.com/changelog/block-friday-rank-sale",
-      "pubDate": "2026-11-24T19:38:57.000Z",
-      "excerpt": "This Block Friday, save **33%** on Hive+, Hive Ultimate, or the Plus-to-Ultimate upgrade! Premium ranks unlock a [range of exclusive…"
-    },
-    {
-      "title": "Replay Cinema: First Person POV & Access Changes",
-      "link": "https://updates.playhive.com/changelog/replay-cinema-first-person-pov-and-access-changes",
-      "pubDate": "2026-11-18T20:55:21.000Z",
-      "excerpt": "First-person POV is now available in the Replay Cinema, and players without a Replay Pass or Hive Ultimate can now view a limited number of replays per day for…"
     }
   ]
 }
