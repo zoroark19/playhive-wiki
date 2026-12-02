@@ -1,7 +1,13 @@
 {
   "source": "https://updates.playhive.com/api/v1/changelog/feed.rss",
-  "fetchedAt": "2026-12-01T15:43:42.903Z",
+  "fetchedAt": "2026-12-02T21:16:53.334Z",
   "items": [
+    {
+      "title": "Block Friday 2026 - WISH GRANTED!",
+      "link": "https://updates.playhive.com/changelog/block-friday-2026-wish-granted-2",
+      "pubDate": "2026-12-01T16:16:56.000Z",
+      "excerpt": "It’s time to find out which players got their wishes granted! Congratulations to the following 100 players, who each received all the items on their wish…"
+    },
     {
       "title": "Happy Winterfest! ⛄",
       "link": "https://updates.playhive.com/changelog/happy-winterfest-snowman",
@@ -19,12 +25,6 @@
       "link": "https://updates.playhive.com/changelog/december-quest-costume",
       "pubDate": "2026-12-01T00:00:00.000Z",
       "excerpt": "Watch your step, this one hurts to stand on... The Brick Head costume can now be purchased from the Quest Store!…"
-    },
-    {
-      "title": "Block Friday 2026 - WISH GRANTED!",
-      "link": "https://updates.playhive.com/changelog/block-friday-2026-wish-granted",
-      "pubDate": "2026-11-26T17:04:00.000Z",
-      "excerpt": "Wishlist Hive items during Block Friday 2026 for a chance to get your wished-for items for FREE! On December 1st, we will randomly draw 100 players and grant…"
     }
   ]
 }
