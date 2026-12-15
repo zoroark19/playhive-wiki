@@ -1,7 +1,19 @@
 {
   "source": "https://updates.playhive.com/api/v1/changelog/feed.rss",
-  "fetchedAt": "2026-12-14T13:43:45.686Z",
+  "fetchedAt": "2026-12-15T19:20:10.580Z",
   "items": [
+    {
+      "title": "North America Region Maintenance",
+      "link": "https://updates.playhive.com/changelog/north-america-region-maintenance-8",
+      "pubDate": "2026-12-15T18:46:26.000Z",
+      "excerpt": "Our North America region will be down for routine scheduled maintenance today, December 15th. Players will automatically connect to their nearest online region…"
+    },
+    {
+      "title": "It's Beewind Time!",
+      "link": "https://updates.playhive.com/changelog/its-beewind-time",
+      "pubDate": "2026-12-14T20:21:58.000Z",
+      "excerpt": "It’s time to hit rewind... or should we say Beewind? Take a look back at your year on The Hive with your very own recap! Your Beewind is your very own Hive…"
+    },
     {
       "title": "Block Friday 2026 - WISH GRANTED!",
       "link": "https://updates.playhive.com/changelog/block-friday-2026-wish-granted-2",
@@ -13,18 +25,6 @@
       "link": "https://updates.playhive.com/changelog/happy-winterfest-snowman",
       "pubDate": "2026-12-01T00:16:55.000Z",
       "excerpt": "The presents are wrapped, and the tree is aglow… Winterfest is back, and Mailbot needs your help! ### Return To Sender 🎈 Grumpus has been up to his old tricks…"
-    },
-    {
-      "title": "December Daily 🎁",
-      "link": "https://updates.playhive.com/changelog/december-daily-gift",
-      "pubDate": "2026-12-01T00:09:10.000Z",
-      "excerpt": "'Tis the season for free cosmetics! December Daily is back and better than ever! From December 1st, a FREE present is waiting for you every other day until…"
-    },
-    {
-      "title": "December Quest Costume",
-      "link": "https://updates.playhive.com/changelog/december-quest-costume",
-      "pubDate": "2026-12-01T00:00:00.000Z",
-      "excerpt": "Watch your step, this one hurts to stand on... The Brick Head costume can now be purchased from the Quest Store!…"
     }
   ]
 }
