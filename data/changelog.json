@@ -1,12 +1,12 @@
 {
   "source": "https://updates.playhive.com/api/v1/changelog/feed.rss",
-  "fetchedAt": "2026-12-15T19:20:10.580Z",
+  "fetchedAt": "2026-12-16T11:38:20.259Z",
   "items": [
     {
-      "title": "North America Region Maintenance",
+      "title": "[Completed] North America Region Maintenance",
       "link": "https://updates.playhive.com/changelog/north-america-region-maintenance-8",
       "pubDate": "2026-12-15T18:46:26.000Z",
-      "excerpt": "Our North America region will be down for routine scheduled maintenance today, December 15th. Players will automatically connect to their nearest online region…"
+      "excerpt": "Maintenance on our North American region is now complete, and the region is fully operational again. Our North America region will be down for routine…"
     },
     {
       "title": "It's Beewind Time!",
