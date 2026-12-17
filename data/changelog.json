@@ -1,7 +1,13 @@
 {
   "source": "https://updates.playhive.com/api/v1/changelog/feed.rss",
-  "fetchedAt": "2026-12-16T11:38:20.259Z",
+  "fetchedAt": "2026-12-17T05:34:15.718Z",
   "items": [
+    {
+      "title": "Hive x Seattle Children's - Bundle of Hope 🐋",
+      "link": "https://updates.playhive.com/changelog/hive-x-seattle-childrens-bundle-of-hope-whale2",
+      "pubDate": "2026-12-16T12:00:00.000Z",
+      "excerpt": "Tis the season to give! Unwrap the Bundle of Hope and support a great cause! Last holiday season, your generosity raised an incredible **$17,428** for [Seattle…"
+    },
     {
       "title": "[Completed] North America Region Maintenance",
       "link": "https://updates.playhive.com/changelog/north-america-region-maintenance-8",
@@ -19,12 +25,6 @@
       "link": "https://updates.playhive.com/changelog/block-friday-2026-wish-granted-2",
       "pubDate": "2026-12-01T16:16:56.000Z",
       "excerpt": "It’s time to find out which players got their wishes granted! Congratulations to the following 100 players, who each received all the items on their wish…"
-    },
-    {
-      "title": "Happy Winterfest! ⛄",
-      "link": "https://updates.playhive.com/changelog/happy-winterfest-snowman",
-      "pubDate": "2026-12-01T00:16:55.000Z",
-      "excerpt": "The presents are wrapped, and the tree is aglow… Winterfest is back, and Mailbot needs your help! ### Return To Sender 🎈 Grumpus has been up to his old tricks…"
     }
   ]
 }
