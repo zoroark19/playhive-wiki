@@ -1,7 +1,13 @@
 {
   "source": "https://updates.playhive.com/api/v1/changelog/feed.rss",
-  "fetchedAt": "2026-12-20T04:40:34.966Z",
+  "fetchedAt": "2026-12-21T05:09:45.077Z",
   "items": [
+    {
+      "title": "🔥 Hot Drop: Triple T Pet",
+      "link": "https://updates.playhive.com/changelog/fire-hot-drop-triple-t-pet",
+      "pubDate": "2026-12-20T12:00:00.000Z",
+      "excerpt": "The next Hot Drop will take place on Sunday, December 27th and will feature the Triple T pet! Do you hear that? Those are footsteps... Along with its unique…"
+    },
     {
       "title": "Hive x Seattle Children's - Bundle of Hope 🐋",
       "link": "https://updates.playhive.com/changelog/hive-x-seattle-childrens-bundle-of-hope-whale2",
@@ -19,12 +25,6 @@
       "link": "https://updates.playhive.com/changelog/its-beewind-time",
       "pubDate": "2026-12-14T20:21:58.000Z",
       "excerpt": "It’s time to hit rewind... or should we say Beewind? Take a look back at your year on The Hive with your very own recap! Your Beewind is your very own Hive…"
-    },
-    {
-      "title": "Block Friday 2026 - WISH GRANTED!",
-      "link": "https://updates.playhive.com/changelog/block-friday-2026-wish-granted-2",
-      "pubDate": "2026-12-01T16:16:56.000Z",
-      "excerpt": "It’s time to find out which players got their wishes granted! Congratulations to the following 100 players, who each received all the items on their wish…"
     }
   ]
 }
