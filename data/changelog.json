@@ -1,7 +1,19 @@
 {
   "source": "https://updates.playhive.com/api/v1/changelog/feed.rss",
-  "fetchedAt": "2026-12-22T06:26:26.042Z",
+  "fetchedAt": "2026-12-23T05:44:43.753Z",
   "items": [
+    {
+      "title": "Christmas Double XP Week: December 22nd - 29th",
+      "link": "https://updates.playhive.com/changelog/christmas-double-xp-week-december-22nd-29th",
+      "pubDate": "2026-12-22T15:59:22.000Z",
+      "excerpt": "DOUBLE XP is active in ALL minigames from now until the end of December 29th! As always, this boost stacks with all other XP boosts, including those from XP…"
+    },
+    {
+      "title": "[Resolved] Xbox Live Outage",
+      "link": "https://updates.playhive.com/changelog/xbox-live-outage-hive-maintenance",
+      "pubDate": "2026-12-22T11:41:29.000Z",
+      "excerpt": "The issues affecting Xbox Live have been resolved, and you should be able to join The Hive again. Xbox Live is currently experiencing an outage. During this…"
+    },
     {
       "title": "🔥 Hot Drop: Triple T Pet",
       "link": "https://updates.playhive.com/changelog/fire-hot-drop-triple-t-pet",
@@ -13,18 +25,6 @@
       "link": "https://updates.playhive.com/changelog/hive-x-seattle-childrens-bundle-of-hope-whale2",
       "pubDate": "2026-12-16T12:00:00.000Z",
       "excerpt": "Tis the season to give! Unwrap the Bundle of Hope and support a great cause! Last holiday season, your generosity raised an incredible **$17,428** for [Seattle…"
-    },
-    {
-      "title": "[Completed] North America Region Maintenance",
-      "link": "https://updates.playhive.com/changelog/north-america-region-maintenance-8",
-      "pubDate": "2026-12-15T18:46:26.000Z",
-      "excerpt": "Maintenance on our North American region is now complete, and the region is fully operational again. Our North America region will be down for routine…"
-    },
-    {
-      "title": "It's Beewind Time!",
-      "link": "https://updates.playhive.com/changelog/its-beewind-time",
-      "pubDate": "2026-12-14T20:21:58.000Z",
-      "excerpt": "It’s time to hit rewind... or should we say Beewind? Take a look back at your year on The Hive with your very own recap! Your Beewind is your very own Hive…"
     }
   ]
 }
