@@ -1,7 +1,13 @@
 {
   "source": "https://updates.playhive.com/api/v1/changelog/feed.rss",
-  "fetchedAt": "2026-12-31T05:57:27.822Z",
+  "fetchedAt": "2027-01-01T06:25:29.801Z",
   "items": [
+    {
+      "title": "January Quest Costume Released",
+      "link": "https://updates.playhive.com/changelog/january-quest-costume-released-4",
+      "pubDate": "2027-01-01T00:00:00.000Z",
+      "excerpt": "Happy New Year! The Frostbite costume can now be purchased from the Quest Store!…"
+    },
     {
       "title": "Double XP Week - Extended!",
       "link": "https://updates.playhive.com/changelog/double-xp-week-extended",
@@ -19,12 +25,6 @@
       "link": "https://updates.playhive.com/changelog/christmas-double-xp-week-december-22nd-29th",
       "pubDate": "2026-12-22T15:59:22.000Z",
       "excerpt": "DOUBLE XP is active in ALL minigames from now until the end of December 29th! As always, this boost stacks with all other XP boosts, including those from XP…"
-    },
-    {
-      "title": "[Resolved] Xbox Live Outage",
-      "link": "https://updates.playhive.com/changelog/xbox-live-outage-hive-maintenance",
-      "pubDate": "2026-12-22T11:41:29.000Z",
-      "excerpt": "The issues affecting Xbox Live have been resolved, and you should be able to join The Hive again. Xbox Live is currently experiencing an outage. During this…"
     }
   ]
 }
